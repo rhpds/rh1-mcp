@@ -89,6 +89,6 @@ traitlets==5.14.3
 typing-inspection==0.4.1
 typing_extensions==4.13.2
 tzdata==2025.2
-urllib3==2.4.0
+urllib3==2.6.0
 wcwidth==0.2.13
 websocket-client==1.8.0
